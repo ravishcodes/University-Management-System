@@ -1,3 +1,10 @@
+![Java](https://img.shields.io/badge/Java-JDK%2017%2B-ED8B00?logo=openjdk&logoColor=white)
+![UI](https://img.shields.io/badge/UI-Swing%20%2F%20AWT-4F46E5)
+![Database](https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white)
+![Connectivity](https://img.shields.io/badge/Connectivity-JDBC-007396)
+![Build](https://img.shields.io/badge/Build-Javac-2F6DB5?logo=java&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-10B981)
+
 # University Management System (Java Swing + MySQL)
 
 A desktop **University Management System** built in **Core Java (Swing & AWT)** with **MySQL (JDBC)** as a Semester 2 academic project for **Object Oriented Programming using Java (`CSET-109`)** at **Bennett University**.
