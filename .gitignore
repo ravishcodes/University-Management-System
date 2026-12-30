@@ -1,0 +1,40 @@
+# Compiled Java bytecode & outputs
+*.class
+*.log
+*.ctxt
+.output/
+bin/
+build/
+dist/
+out/
+target/
+
+# Package / archive / installer files
+*.exe
+*.msi
+*.zip
+*.tar.gz
+*.rar
+
+# Local database credentials (NEVER commit real passwords!)
+config.properties
+.env
+*.local.properties
+
+# IDE & editor files
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/private/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary / Office lock files
+~$*
+*.tmp
